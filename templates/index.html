@@ -1,20 +1,93 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Learn English - Primary School</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduKids English - Learn and Have Fun!</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
 </head>
+
 <body>
-  <header>
-    <h1>Learn English and Have Fun!</h1>
-    <p>An interactive and voice-powered learning platform for primary school kids.</p>
-    <nav>
-      <a href="/courses">Lessons</a>
-      <a href="/games">Games & Voice</a>
-      <a href="/login">Login</a>
-      <a href="/register">Register</a>
-    </nav>
-  </header>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">🌟</span>
+            <h1>EduKids<span>English</span></h1>
+        </div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/courses">Lessons</a>
+            <a href="/games">Games</a>
+            <a href="/login">Login</a>
+            <a href="/register" class="register-btn">Join Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+
+            <div class="hero-content">
+                <span class="welcome">WELCOME TO EDUKIDS ENGLISH!</span>
+
+                <h2>
+                    Learn English<br>
+                    <span>and Have Fun!</span>
+                </h2>
+
+                <p>
+                    Discover a fun way to learn English!
+                    Explore new words, play exciting games
+                    and improve your English every day.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="/courses" class="primary-btn">
+                        Start Learning →
+                    </a>
+
+                    <a href="/games" class="secondary-btn">
+                        Explore Games
+                    </a>
+                </div>
+
+                <div class="features">
+                    <div>
+                        <span>📚</span>
+                        <p>Fun Lessons</p>
+                    </div>
+
+                    <div>
+                        <span>🎮</span>
+                        <p>Learning Games</p>
+                    </div>
+
+                    <div>
+                        <span>🎤</span>
+                        <p>Voice Practice</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-circle">
+                    <div class="learning-illustration">📖</div>
+                    <span class="floating-star">⭐</span>
+                    <span class="floating-book">📚</span>
+                    <span class="floating-pencil">✏️</span>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 EduKids English | Learn Today, Shine Tomorrow! ✨</p>
+    </footer>
+
 </body>
 </html>
