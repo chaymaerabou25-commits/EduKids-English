@@ -1,0 +1,317 @@
+/* =========================
+   1. GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background-color: #f5f8ff;
+    color: #263653;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* =========================
+   2. NAVIGATION
+========================= */
+
+.navbar {
+    background-color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 32px;
+}
+
+.logo h1 {
+    font-size: 25px;
+    color: #3978d5;
+}
+
+.logo h1 span {
+    color: #ffad42;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #263653;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #3978d5;
+}
+
+nav .register-btn {
+    background-color: #3978d5;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 25px;
+}
+
+nav .register-btn:hover {
+    background-color: #245bb0;
+    color: white;
+}
+
+/* =========================
+   3. HERO SECTION
+========================= */
+
+.hero {
+    max-width: 1250px;
+    margin: auto;
+    padding: 90px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    min-height: 650px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.welcome {
+    display: inline-block;
+    color: #3978d5;
+    background-color: #e3edff;
+    padding: 9px 17px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero-content h2 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 25px 0;
+    color: #263653;
+}
+
+.hero-content h2 span {
+    color: #3978d5;
+}
+
+.hero-content > p {
+    color: #64748b;
+    font-size: 18px;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   4. BUTTONS
+========================= */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background-color: #3978d5;
+    color: white;
+    box-shadow: 0 6px 15px rgba(57, 120, 213, 0.25);
+}
+
+.primary-btn:hover {
+    background-color: #245bb0;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background-color: white;
+    color: #3978d5;
+    border: 2px solid #dce8fa;
+}
+
+.secondary-btn:hover {
+    background-color: #eaf1ff;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   5. FEATURES
+========================= */
+
+.features {
+    display: flex;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.features div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.features span {
+    font-size: 25px;
+}
+
+.features p {
+    font-size: 13px;
+    font-weight: bold;
+    color: #52627a;
+}
+
+/* =========================
+   6. ILLUSTRATION
+========================= */
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-circle {
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #dceaff, #fff0cc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.learning-illustration {
+    font-size: 150px;
+}
+
+.floating-star,
+.floating-book,
+.floating-pencil {
+    position: absolute;
+    font-size: 40px;
+}
+
+.floating-star {
+    top: 30px;
+    right: 35px;
+}
+
+.floating-book {
+    bottom: 35px;
+    left: 15px;
+}
+
+.floating-pencil {
+    top: 45px;
+    left: 25px;
+}
+
+/* =========================
+   7. FOOTER
+========================= */
+
+footer {
+    background-color: white;
+    text-align: center;
+    padding: 22px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* =========================
+   8. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 25px;
+    }
+
+    .hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .features {
+        justify-content: center;
+    }
+
+    .image-circle {
+        width: 280px;
+        height: 280px;
+    }
+
+    .learning-illustration {
+        font-size: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-content h2 {
+        font-size: 38px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .features {
+        gap: 15px;
+    }
+}
